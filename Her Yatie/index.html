@@ -16,7 +16,7 @@
 <!-- ============ HEADER ============ -->
 <header class="site-header">
   <div style="background:var(--ink); color:var(--cream); text-align:center; padding:8px 16px; font-size:12px; letter-spacing:0.03em;">
-    <strong style="color:var(--gold-bright);">October Sale</strong> &mdash; up to 29% off select bags &middot; 1st&ndash;31st October &middot; <a href="#shop" style="color:var(--gold-bright); text-decoration:underline;">Shop now</a>
+    <strong style="color:var(--gold-bright);">Black November Sale</strong> &mdash; up to 29% off select bags &middot; 1st&ndash;30th November &middot; <a href="#shop" style="color:var(--gold-bright); text-decoration:underline;">Shop now</a>
   </div>
   <div class="header-inner">
     <a class="brand" href="#home">
@@ -87,6 +87,13 @@
         <h3>Bags</h3>
         <span>Totes, clutches &amp; crossbody</span>
       </button>
+      <button class="cat-card" data-filter="Accessories">
+        <span class="icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#B8923E" stroke-width="1.3"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.6"/></svg>
+        </span>
+        <h3>Accessories</h3>
+        <span>Scarves, belts &amp; jewellery</span>
+      </button>
             <button class="cat-card" data-filter="Shoes" disabled style="opacity:0.55; cursor:not-allowed; position:relative;">
         <span style="position:absolute; top:10px; right:10px; background:var(--ink); color:#fff; font-size:10px; letter-spacing:0.08em; padding:4px 10px; border-radius:999px; text-transform:uppercase;">Coming Soon</span>
         <span class="icon" aria-hidden="true">
@@ -94,14 +101,6 @@
         </span>
         <h3>Shoes</h3>
         <span>Heels, flats &amp; sandals</span>
-      </button>
-        <button class="cat-card" data-filter="Accessories" disabled style="opacity:0.55; cursor:not-allowed; position:relative;">
-        <span style="position:absolute; top:10px; right:10px; background:var(--ink); color:#fff; font-size:10px; letter-spacing:0.08em; padding:4px 10px; border-radius:999px; text-transform:uppercase;">Coming Soon</span>
-        <span class="icon" aria-hidden="true">
-          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#B8923E" stroke-width="1.3"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.6"/></svg>
-        </span>
-        <h3>Accessories</h3>
-        <span>Scarves, belts &amp; jewellery</span>
       </button>
     </div>
   </div>
@@ -121,8 +120,8 @@
     <div class="filter-row" id="filterRow">
       <button class="filter-btn active" data-filter="All">All</button>
       <button class="filter-btn" data-filter="Bags">Bags</button>
+            <button class="filter-btn" data-filter="Accessories">Accessories</button>
       <button class="filter-btn" data-filter="Shoes" disabled style="opacity:0.45; cursor:not-allowed;">Shoes (Coming Soon)</button>
-      <button class="filter-btn" data-filter="Accessories" disabled style="opacity:0.45; cursor:not-allowed;">Accessories (Coming Soon)</button>
     </div>
     <div class="product-grid" id="productGrid"></div>
     <div style="text-align:center; margin-top:36px;">
