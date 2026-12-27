@@ -86,15 +86,15 @@ img { max-width: 100%; display: block; }
   text-decoration: none;
 }
 .brand img {
-  height: 46px;
-  width: 46px;
+  height: 50px;
+  width: 50px;
   object-fit: cover;
   border-radius: 50%;
   border: 1px solid var(--line);
 }
 .brand-name {
   font-family: 'Playfair Display', serif;
-  font-size: 19px;
+  font-size: 22px;
   letter-spacing: 0.05em;
   line-height: 1;
 }

@@ -1,5 +1,5 @@
 /* ============ CONFIG ============ */
-const WHATSAPP_NUMBER = "211912488233"; // Yallah Collections business WhatsApp number
+const WHATSAPP_NUMBER = "211912488233"; // Dalaa business WhatsApp number
 const CURRENCY = "$";
 const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQPN9y_HjscC51UWn78BbMN26kiBKXHFQhzGsvvr0kAfOS8ADGMC-SrFCW48Dex-0-56kSNqNwXPzzm/pub?output=csv";
 
@@ -241,7 +241,7 @@ function submitOrder(e) {
   }).join("\n");
 
   const message =
-`New order from Yallah Collections website
+`New order from Dalaa website
 
 Name: ${name}
 Phone: ${phone}
